@@ -496,6 +496,19 @@ h3[style*="uppercase"],#mName,#regions .card>span:first-child{text-transform:non
     <div class="tl" id="tl" role="group" aria-label="Territorial timeline"></div>
     <div class="chips" role="group" aria-label="Geographical feature" id="powerFeats" style="margin-top:12px"></div>
     <div class="chain" id="chain" aria-live="polite"></div>
+    <div class="panel row" style="gap:24px;margin-top:12px">
+      <div class="col" style="flex:1 1 380px">
+        <span class="k" style="color:var(--gold2)">Two classic theories · Mackinder and Spykman</span>
+        <h3 style="font-size:36px">Heartland and Rimland</h3>
+        <div class="chips" role="group" aria-label="Heartland and Rimland steps" id="hrChips"></div>
+        <div id="hrCard" class="col" aria-live="polite" style="gap:10px"></div>
+      </div>
+      <div class="mapbox" style="flex:1.5 1 560px;min-width:0" id="b-hr">
+        <div class="map tall" id="m-hr" role="img" aria-label="Eurasia with Mackinder's Heartland, Spykman's Rimland, Russia's borders and its pushes to the rim"></div>
+        <div class="fail">The map needs the Plotly library from a public CDN.</div>
+        <div class="mapcap"><span>RED = HEARTLAND (MACKINDER 1904) · DOTTED = EAST EUROPE (1919) · BLUE = RIMLAND (SPYKMAN 1944) · WHITE LINE = RUSSIA TODAY</span><span>SCHEMATIC ZONES DRAWN BY US AFTER THE AUTHORS</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -545,18 +558,20 @@ h3[style*="uppercase"],#mName,#regions .card>span:first-child{text-transform:non
     <div class="panel row" style="gap:24px">
       <div class="col" style="flex:1 1 380px">
         <span class="k" style="color:var(--gold2)">Where Russians live · the map is lopsided</span>
-        <h3 style="font-size:36px;text-transform:uppercase">West of the Urals vs the empty east</h3>
-        <p style="color:var(--soft)">The Ural, Siberian and Far Eastern federal districts cover 76.8% of Russia but held 25.2% of its people in the 2021 census; the five western districts hold 74.8% on 23.2% of the land. Bubbles show the 22 cities on the map at their 2021 census size.</p>
+        <h3 style="font-size:36px;text-transform:uppercase">Where people and power sit</h3>
+        <p style="color:var(--soft)">The Ural, Siberian and Far Eastern federal districts cover 76.8% of Russia but held 25.2% of its people in the 2021 census; the five western districts hold 74.8% on 23.2% of the land. Switch the map between density and the centres of economic power, today and in the USSR.</p>
         <span class="tag v">VERIFIED FACT · ROSSTAT [S30, S32]</span>
+        <div class="chips" role="group" aria-label="Map view" id="popChips"></div>
+        <div id="popCard" class="col" aria-live="polite" style="gap:8px"></div>
         <div class="card" style="border-color:rgba(224,58,45,.4)">
           <span class="k" style="color:var(--gold2)">Latest data point · demography</span>
           <p style="color:var(--ink)">Rosstat’s last published estimate is 146,119,928 people on 1 Jan 2025 [S26]. Russia recorded 1.222 m births in 2024, the fewest since 1999 [S34]. Since 2025 Rosstat no longer publishes monthly births and deaths [S18]; demographer Alexei Raksha estimates about 1.18 m births in 2025, an unofficial figure [S16]. Rosstat’s pessimistic scenario sees 130.6 m people by 2046 [S17].</p>
         </div>
       </div>
       <div class="mapbox" style="flex:1.2 1 460px;min-width:0" id="b-pop">
-        <div class="map" id="m-pop" role="img" aria-label="Russia's largest cities sized by population, with the Urals dividing line"></div>
+        <div class="map" id="m-pop" role="img" aria-label="Population density of Russia's regions, with power centres today and in the USSR"></div>
         <div class="fail">The map needs the Plotly library from a public CDN.</div>
-        <div class="mapcap"><span>RED = FIVE WESTERN FEDERAL DISTRICTS · DARK = URAL, SIBERIAN, FAR EASTERN · BUBBLES = 2021 CENSUS</span></div>
+        <div class="mapcap"><span id="popCap"></span></div>
       </div>
     </div>
     <div class="grid g4">
@@ -763,6 +778,9 @@ S36:['Suwałki Gap: the Polish–Lithuanian border strip of about 65 km between 
 S37:['Natural Earth (public domain). 1:50m physical vectors: geography regions (ranges, plains, plateaus) and rivers. Simplified for the web.','https://www.naturalearthdata.com/downloads/50m-physical-vectors/'],
 S38:['geoBoundaries (CC BY 4.0), William & Mary geoLab. Russia and Ukraine ADM1 boundaries (simplified). Used for Donbas, Crimea, Kaliningrad, Moscow and the federal districts.','https://www.geoboundaries.org/'],
 S39:['Potsdam Conference, Protocol of the Proceedings, 1 August 1945, section VI: “City of Koenigsberg and the adjacent area”. Avalon Project, Yale Law School.','https://avalon.law.yale.edu/20th_century/decade17.asp'],
+S40:['Mackinder, H. J. (1904). “The Geographical Pivot of History”. The Geographical Journal, 23(4), 421–437.','https://doi.org/10.2307/1775498'],
+S41:['Mackinder, H. J. (1919). Democratic Ideals and Reality: A Study in the Politics of Reconstruction. London: Constable. Source of “Who rules East Europe commands the Heartland”.',''],
+S42:['Spykman, N. J. (1944). The Geography of the Peace. New York: Harcourt, Brace. Source of “Who controls the rimland rules Eurasia”.',''],
 S27:['SIPRI Yearbook 2025. World nuclear forces: Russia holds the largest inventory of nuclear warheads.','https://www.sipri.org/media/press-release/2025/nuclear-risks-grow-new-arms-race-looms-new-sipri-yearbook-out-now'],
 S28:['Encyclopaedia Britannica. “Russia”: area (~17.1 m km²), relief, climate, drainage, time zones.','https://www.britannica.com/place/Russia'],
 S29:['Euronews (11 Nov 2026). “Russia’s last openly critical newspaper Novaya Gazeta shuts its Moscow office”: closure announced 30 Oct, newsroom closed 9 Nov 2026.','https://www.euronews.com/2026/11/11/russias-last-openly-critical-newspaper-novaya-gazeta-shuts-its-moscow-office'],
@@ -1079,14 +1097,67 @@ function kalMap(){
 /* 2021 census, city population [S30] */
 var CITIES=[['Moscow',55.75,37.62,13010112],['St Petersburg',59.93,30.33,5601911],['Novosibirsk',55.03,82.92,1633595],['Yekaterinburg',56.84,60.6,1544376],['Kazan',55.79,49.1,1308660],['Nizhny Novgorod',56.33,44,1228199],['Chelyabinsk',55.16,61.4,1189525],['Krasnoyarsk',56.01,92.87,1187771],['Samara',53.2,50.15,1173299],['Ufa',54.74,55.97,1144809],['Rostov-on-Don',47.23,39.7,1142162],['Omsk',54.98,73.37,1125695],['Krasnodar',45.04,38.98,1099344],['Voronezh',51.67,39.2,1057681],['Perm',58.01,56.25,1034002],['Volgograd',48.7,44.5,1028036],['Khabarovsk',48.48,135.07,617441],['Irkutsk',52.29,104.3,617264],['Vladivostok',43.12,131.9,603519],['Yakutsk',62.03,129.73,355443],['Murmansk',68.97,33.08,270384],['Norilsk',69.35,88.2,174453]];
 var EAST_FD=['Ural','Siberian','Far Eastern'];
+
+/* ================= ÁLVARO · DENSITY AND POWER CENTRES ================= */
+/* Rosstat, 2021 census population and area by federal subject [S32]; densities are our calculation */
+var DENS={'Moscow':[13010112,2561],'Moscow Oblast':[8524665,44329],'Krasnodar Krai':[5838273,75485],'Saint Petersburg':[5601911,1403],'Sverdlovsk Oblast':[4268998,194307],'Rostov Oblast':[4200729,100967],'Bashkortostan':[4091423,142947],'Tatarstan':[4004809,67847],'Chelyabinsk Oblast':[3431224,88529],'Dagestan':[3182054,50270],'Samara Oblast':[3172925,53565],'Nizhny Novgorod Oblast':[3119115,76624],'Stavropol Krai':[2907593,66160],'Krasnoyarsk Krai':[2856971,2366797],'Novosibirsk Oblast':[2797176,177756],'Kemerovo Oblast':[2600923,95725],'Perm Krai':[2532405,160236],'Volgograd Oblast':[2500781,112877],'Saratov Oblast':[2442575,101240],'Irkutsk Oblast':[2370102,774846],'Voronezh Oblast':[2308792,52216],'Altai Krai':[2163693,167996],'Leningrad oblast':[2000997,83908],'Orenburg Oblast':[1862767,123702],'Omsk Oblast':[1858798,141140],'Primorsky Krai':[1845165,164673],'Khanty-Mansiysk Autonomous Okrug – Ugra':[1711480,534801],'Tyumen Oblast':[1601940,160122],'Chechnya':[1510824,16165],'Belgorod Oblast':[1540486,27134],'Tula Oblast':[1501214,25679],'Udmurtia':[1452914,42061],'Vladimir Oblast':[1348134,29084],'Penza Oblast':[1266348,43352],'Tver Oblast':[1230171,84201],'Yaroslavl Oblast':[1209811,36177],'Ulyanovsk Oblast':[1196745,37181],'Chuvashia':[1186909,18343],'Bryansk Oblast':[1169161,34857],'Kirov Oblast':[1153680,120374],'Vologda Oblast':[1142827,144527],'Lipetsk Oblast':[1143224,24047],'Ryazan Oblast':[1102810,39605],'Kaluga Oblast':[1069904,29777],'Kursk Oblast':[1082458,29997],'Tomsk Oblast':[1062666,314391],'Kaliningrad':[1029966,15125],'Sakha Republic':[995686,3083523],'Zabaykalsky Krai':[1004125,431892],'Buryatia':[978588,351334],'Arkhangelsk Oblast':[978873,413103],'Tambov Oblast':[982991,34462],'Astrakhan Oblast':[960142,49024],'Kabardino-Balkaria':[904200,12470],'Ivanovo Oblast':[927828,21437],'Smolensk Oblast':[888421,49779],'Republic of Mordovia':[783552,26128],'Amur Oblast':[766912,361908],'Kurgan Oblast':[776661,71488],'Komi Republic':[737853,416774],'Oryol Oblast':[713374,24652],'North Ossetia–Alania':[687357,7987],'Mari El':[677097,23375],'Murmansk Oblast':[667744,144902],'Pskov Oblast':[599084,55399],'Novgorod Oblast':[583387,54501],'Kostroma Oblast':[580976,60211],'Ingushetia':[509541,3628],'Khakassia':[534795,61569],'Yamalo-Nenets Autonomous Okrug':[510490,769250],'Republic of Karelia':[533121,180520],'Adygea':[496934,7792],'Karachay-Cherkessia':[469865,14277],'Sakhalin Oblast':[466609,87101],'Tuva':[336651,168604],'Kamchatka Krai':[291705,464275],'Kalmykia':[267133,74731],'Altai Republic':[210924,92903],'Jewish Autonomous Oblast':[150453,36271],'Magadan Oblast':[136085,462464],'Chukotka Autonomous Okrug':[47490,721481],'Nenets Autonomous Okrug':[41434,176810],'Khabarovsk Krai':[1292944,787633]};
+var CTYPE={fin:['Finance and government','#F4F5F8','star'],ind:['Industry','#E8A33A','square'],res:['Oil, gas, coal, metals','#3D7BE0','diamond'],agri:['Farming','#7DBF5A','triangle-up'],port:['Ports','#9DBDF7','circle']};
+var CL_NOW=[[55.75,37.62,'Moscow','fin','Moscow · finance, government, head offices'],[59.93,30.33,'St Petersburg','port','St Petersburg · shipbuilding, Baltic ports'],[59.68,28.4,'Ust-Luga','port','Ust-Luga · largest Baltic port'],[56.33,44,'Nizhny Novgorod','ind','Nizhny Novgorod · cars and trucks'],[53.51,49.42,'Togliatti','ind','Togliatti · cars (Lada)'],[55.74,52.4,'Nab. Chelny','ind','Naberezhnye Chelny · trucks (KAMAZ)'],[56.84,60.6,'Yekaterinburg','ind','Yekaterinburg · heavy machinery'],[53.41,59,'Magnitogorsk','ind','Magnitogorsk and Chelyabinsk · steel'],[55.03,82.92,'Novosibirsk','ind','Novosibirsk · science and machinery'],[61.25,73.4,'Surgut','res','Khanty-Mansi (Surgut) · oil'],[66.08,76.68,'Yamal','res','Yamal (Novy Urengoy) · gas'],[53.76,87.1,'Kuzbass','res','Kuzbass · coal'],[69.35,88.2,'Norilsk','res','Norilsk · nickel and palladium'],[51.3,37.84,'Kursk anomaly','res','Kursk Magnetic Anomaly · iron ore'],[45.04,38.98,'Kuban','agri','Kuban (Krasnodar) · wheat, sunflower'],[47.23,39.72,'Rostov','agri','Rostov · grain'],[45.04,41.97,'Stavropol','agri','Stavropol · grain'],[51.67,39.2,'Voronezh','agri','Voronezh · black-earth farming'],[44.72,37.77,'Novorossiysk','port','Novorossiysk · grain and oil exports'],[43.12,131.9,'Vladivostok','port','Vladivostok · Pacific port'],[51.8,143.1,'Sakhalin','res','Sakhalin · oil and LNG']];
+var CL_USSR=[[48,37.8,'Donbas','ind','Donbas · coal and steel (Ukraine)'],[47.91,33.39,'Kryvyi Rih','res','Kryvyi Rih · iron ore (Ukraine)'],[48.46,35.05,'Dnipro','ind','Dnipro · steel and rockets (Ukraine)'],[49.99,36.23,'Kharkiv','ind','Kharkiv · tanks and tractors (Ukraine)'],[49.59,32.2,'Breadbasket','agri','Ukraine · the USSR’s breadbasket'],[46.48,30.72,'Odesa','port','Odesa · Black Sea port (Ukraine)'],[53.9,27.56,'Minsk','ind','Minsk · tractors and trucks (Belarus)'],[56.95,24.1,'Riga','port','Riga · Baltic port (Latvia)'],[51.17,71.43,'Virgin Lands','agri','Northern Kazakhstan · Virgin Lands grain, from 1954'],[49.8,73.1,'Karaganda','res','Karaganda · coal (Kazakhstan)'],[45.92,63.34,'Baikonur','ind','Baikonur · space launches (Kazakhstan)'],[40.41,49.87,'Baku','res','Baku · oil (Azerbaijan)'],[41.3,69.24,'Cotton belt','agri','Uzbekistan · cotton']];
+var USSR14=['UKR','BLR','MDA','EST','LVA','LTU','GEO','ARM','AZE','KAZ','UZB','TKM','KGZ','TJK'];
+var POPV=[['dens','Population density (2021)','The map is lopsided. Moscow city has about 5,080 people per km² and Chukotka about 0.07; Russia as a whole has 8.5. The red belt runs from St Petersburg and Moscow down to the black-earth south and the North Caucasus, with a thin ribbon along the Trans-Siberian. Most of Siberia and the Far East is almost empty.','v','VERIFIED FACT · ROSSTAT 2021 CENSUS [S32] · DENSITIES OUR CALCULATION','DARK = UNDER 1 PERSON PER KM² · RED = 10–100 · LIGHT = OVER 1,000 · ROSSTAT 2021 CENSUS'],['now','Power centres today','Power still sits in the west: Moscow for money and government, the Volga and the Urals for industry, the black-earth south for grain and exports. East of the Urals power means resources: oil and gas in West Siberia, coal in Kuzbass, nickel in Norilsk. They are extracted in the empty east and shipped west or abroad.','a','OUR ANALYSIS · ON ROSSTAT DENSITY [S32]','★ FINANCE · ■ INDUSTRY · ◆ OIL, GAS, COAL, METALS · ▲ FARMING · ● PORTS'],['ussr','Power centres in the USSR (1989)','In the late Soviet years the map of power ran far beyond today’s Russia: Donbas coal and steel, Kryvyi Rih iron, Ukraine’s farmland, Kazakhstan’s Virgin Lands, Baku oil, the Baltic ports. In 1991 Russia lost all of them. Donbas, the old industrial heart, is the land Moscow demanded in Abu Dhabi.','a','OUR ANALYSIS','BLUE = SOVIET REPUBLICS LOST IN 1991 · LARGE OUTLINED MARKERS = CENTRES LEFT OUTSIDE RUSSIA']];
+var popMode=0;
+function fmtD(d){return d>=100?Math.round(d).toLocaleString('en-US'):d>=10?d.toFixed(1):d.toFixed(2)}
+var CL_LBL=['Moscow','St Petersburg','Yekaterinburg','Surgut','Yamal','Kuzbass','Norilsk','Kuban','Vladivostok','Sakhalin','Donbas','Virgin Lands','Baku','Riga','Baikonur','Cotton belt'];
+function clTraces(list,big){var o=[];list=list.map(function(c){return [c[0],c[1],CL_LBL.indexOf(c[2])>=0?c[2]:'',c[3],c[4]]});Object.keys(CTYPE).forEach(function(k){var a=list.filter(function(c){return c[3]===k});if(!a.length)return;var t=CTYPE[k];
+  o.push({type:'scattergeo',mode:'markers+text',lat:a.map(function(c){return c[0]}),lon:a.map(function(c){return c[1]}),text:a.map(function(c){return c[2]}),customdata:a.map(function(c){return c[4]}),textposition:'top center',textfont:{color:big?'#C9DAF8':'#F4F5F8',size:10,family:'IBM Plex Mono, monospace'},hovertemplate:'%{customdata}<extra></extra>',marker:{size:big?15:11,symbol:t[2],color:t[1],line:{color:big?'#FFFFFF':'#0A0D18',width:big?2:1}}})});return o}
 function popMap(){
-  var ids=GEO.RUS.features.map(function(f){return f.id}),z=GEO.RUS.features.map(function(f){return EAST_FD.indexOf(f.properties.fd)>=0?1:0});
-  var txt=GEO.RUS.features.map(function(f){return f.id+' · '+f.properties.fd+' Federal District'});
-  var d=[adm(GEO.RUS,ids,z,[[0,'rgba(224,58,45,.35)'],[1,'#1E2730']],txt,'rgba(10,18,24,.6)')].concat(neRegion('Ural Mountains','rgba(176,132,82,.7)','#B08452'),
-    {type:'scattergeo',mode:'markers',lat:CITIES.map(function(c){return c[1]}),lon:CITIES.map(function(c){return c[2]}),text:CITIES.map(function(c){return c[0]+' · '+c[3].toLocaleString('en-US')+' (2021 census)'}),hovertemplate:'%{text}<extra></extra>',marker:{size:CITIES.map(function(c){return 5+Math.sqrt(c[3]/1e6)*9}),color:'rgba(255,255,255,.55)',line:{color:'#fff',width:1}}},
-    labels([[55.75,37.62,'MOSCOW','bottom center'],[59.93,30.33,'ST PETERSBURG','top left'],[55.03,82.92,'NOVOSIBIRSK','top center'],[43.12,131.9,'VLADIVOSTOK','bottom center'],[57,47,'WEST · 75% OF PEOPLE','middle center'],[64,105,'EAST OF THE URALS · 77% OF LAND · 25% OF PEOPLE','middle center']],'#F4F5F8',10));
-  draw('m-pop',d,lay(ortho(85,56,1.5,15),{dragmode:'pan'}));
+  var F=GEO.RUS.features,ids=F.map(function(f){return f.id});
+  var z=F.map(function(f){var v=DENS[f.id];return v?Math.log10(v[0]/v[1]):null});
+  var txt=F.map(function(f){var v=DENS[f.id];return v?f.id+' · '+fmtD(v[0]/v[1])+' people per km² · '+v[0].toLocaleString('en-US')+' people (2021)':f.id});
+  var cs=[[0,'#18202C'],[0.25,'#2E2236'],[0.42,'#5A1E22'],[0.6,'#A3302A'],[0.78,'#E26A3A'],[1,'#F7DCA6']];
+  var ch=adm(GEO.RUS,ids,z,cs,txt,'rgba(10,18,24,.7)',-1.3,3.8);
+  var m=POPV[popMode][0],d=[];
+  if(m==='ussr'){var u=ctry(USSR14,USSR14.map(function(){return 1}),flat('rgba(61,123,224,.28)'),USSR14.map(function(c){return c+' · Soviet republic until 1991'}),'#9DBDF7');d.push(u)}
+  if(m!=='dens')ch.marker.opacity=0.55;
+  d.push(ch);
+  if(m==='dens')d.push(labels([[55.75,37.62,'MOSCOW 5,080/KM²','bottom center'],[66,172,'CHUKOTKA 0.07/KM²','middle center'],[64,105,'EAST OF THE URALS · 77% OF LAND · 25% OF PEOPLE','middle center']],'#F4F5F8',10));
+  else d=d.concat(clTraces(CL_NOW,false));
+  if(m==='ussr')d=d.concat(clTraces(CL_USSR,true));
+  var g=m==='ussr'?ortho(68,50,1.35,15):ortho(85,56,1.5,15);
+  draw('m-pop',d,lay(g,{dragmode:'pan'}));
 }
+function renderPopCard(){var v=POPV[popMode];$('#popCard').innerHTML='<p style="color:var(--soft)">'+v[2]+'</p><span class="tag '+v[3]+'">'+v[4]+'</span>';cite($('#popCard'));$('#popCap').textContent=v[5];
+  $$('#popChips button').forEach(function(b,i){b.setAttribute('aria-pressed',String(i===popMode))})}
+function popInit(){var box=$('#popChips');POPV.forEach(function(v,i){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=v[1];b.addEventListener('click',function(){popMode=i;renderPopCard();if(OK&&drawn.pop)safe('b-pop',popMap)});box.appendChild(b)});renderPopCard()}
+
+/* ================= ÁLVARO · HEARTLAND AND RIMLAND ================= */
+/* Schematic zones drawn by us after Mackinder (1904, 1919) and Spykman (1944) [S40–S42]; paths are [lat,lon] */
+var HEART=[[69,40],[72,60],[73,80],[76,105],[72,130],[66,140],[58,135],[52,120],[47,115],[42,105],[38,95],[36,80],[35,70],[36,60],[38,52],[41,48],[45,47],[48,44],[52,40],[56,38],[62,36],[66,38],[69,40]];
+var EEUR=[[56,38],[52,40],[48,44],[46,40],[46,30],[45,22],[48,16],[52,14],[55,18],[58,24],[60,30],[62,36],[56,38]];
+var RIM=[
+  [[71,26],[66,30],[60,30],[58,24],[55,18],[52,14],[48,16],[45,22],[46,30],[44,32],[41,29],[38,26],[36,22],[36,-6],[43,-9.5],[48,-4.5],[51,2],[54,8],[57,8],[59,5],[63,8],[68,14],[71,26]],
+  [[44,32],[46,30],[46,40],[45,47],[41,48],[38,52],[36,60],[30,62],[25,57],[22,59],[13,45],[15,42],[29,34],[33,35],[36,36],[38,30],[41,29],[44,32]],
+  [[36,60],[35,70],[36,80],[30,85],[28,92],[22,92],[16,82],[8,77],[15,73],[22,69],[25,62],[30,62],[36,60]],
+  [[28,92],[30,100],[38,95],[42,105],[47,115],[52,120],[48,135],[43,131],[39,127],[35,126],[31,122],[23,116],[19,110],[10,109],[1,104],[8,98],[16,95],[22,92],[28,92]]
+];
+var PUSH=[[[55.75,37.62],[59.93,30.33],'1703 · Baltic'],[[55.75,37.62],[44.6,33.52],'1783 & 2014 · Crimea'],[[55.75,37.62],[48,37.8],'2014–26 · Donbas'],[[55.75,37.62],[34.9,35.9],'2015 · Syria (Tartus)'],[[55.03,82.92],[34.53,69.17],'1979 · Afghanistan'],[[52.03,113.5],[38.8,121.25],'1898 · Port Arthur']];
+var HRV=[['1 · Heartland','Mackinder (1904) called inner Eurasia the “pivot” of world politics: a vast plain that sea power cannot reach, its rivers draining to the frozen Arctic or to closed seas. In 1919 he added Eastern Europe as its gateway: “Who rules East Europe commands the Heartland” [S40, S41].','m','THEORY · MACKINDER [S40, S41]'],['2 · Rimland','Spykman (1944) answered that real power lies on the Rimland, the ring of coasts from Western Europe through the Middle East and India to China and Korea, where most people, industry and ports are: “Who controls the rimland rules Eurasia” [S42]. US containment in the Cold War, with NATO, CENTO, SEATO and bases in Japan and Korea, was built along that ring.','m','THEORY · SPYKMAN [S42]'],['3 · Russia on top','Lay Russia over the two zones. It covers almost all of Mackinder’s Heartland, but almost none of Spykman’s Rimland. Its people and industry crowd onto the western edge of the Heartland, the part closest to the European rim (see the density map in Act III).','a','OUR ANALYSIS'],['4 · The push to the rim','The relationship between the two is one of pressure. From the Heartland, Russia pushes out to the Rimland for warm-water ports, people and buffers; the Rimland powers push back. The Baltic in 1703, Crimea in 1783 and 2014, Port Arthur in 1898, Afghanistan in 1979, Syria in 2015, and now Ukraine, where the Heartland meets the European rim.','a','OUR ANALYSIS · BUILDS ON MARSHALL [S1]']];
+var hrStep=0;
+function hrMap(){
+  var d=[],s=hrStep;
+  d.push(poly(HEART,'rgba(224,58,45,.34)','#FF7A6B','Heartland · Mackinder 1904'));
+  d.push(poly(EEUR,'rgba(224,58,45,.16)','#FF7A6B','East Europe · Mackinder 1919 gateway'));d[1].line.dash='dot';
+  if(s>=1)RIM.forEach(function(r){d.push(poly(r,'rgba(61,123,224,.30)','#9DBDF7','Rimland · Spykman 1944'))});
+  if(s>=2){var r=ctry(['RUS'],[1],flat('rgba(0,0,0,0)'),['Russia today'],'#F4F5F8');r.marker.line.width=2.2;d.push(r)}
+  if(s>=3){PUSH.forEach(function(p){d.push(line(gcPts(p[0],p[1],40),2.4,'#E8A33A','dash',p[2]))});d.push(pts(PUSH.map(function(p){return [p[1][0],p[1][1],p[2],'bottom center']}),{size:9,color:'#E8A33A',fill:'#E8A33A',tc:'#F2C46B',ts:10}))}
+  d.push(labels([[60,85,'HEARTLAND','middle center'],[50,30,'EAST EUROPE','middle center']].concat(s>=1?[[46,4,'RIMLAND','middle center'],[24,78,'RIMLAND','middle center'],[30,112,'RIMLAND','middle center'],[54,-3,'UK · OFFSHORE','middle center'],[37,139,'JAPAN · OFFSHORE','middle center']]:[]),'#F4F5F8',11));
+  var g=geo({projection:{type:'natural earth'},lonaxis:{range:[-15,150]},lataxis:{range:[0,80]}});
+  draw('m-hr',d,lay(g));
+}
+function renderHr(){var v=HRV[hrStep];$('#hrCard').innerHTML='<p style="color:var(--soft)">'+v[1]+'</p><span class="tag '+v[2]+'">'+v[3]+'</span>';cite($('#hrCard'));
+  $$('#hrChips button').forEach(function(b,i){b.setAttribute('aria-pressed',String(i===hrStep))})}
+function hrInit(){var box=$('#hrChips');HRV.forEach(function(v,i){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=v[0];b.addEventListener('click',function(){hrStep=i;renderHr();if(OK&&drawn.hr)safe('b-hr',hrMap)});box.appendChild(b)});renderHr()}
 
 /* ================= III.2 TWO RUSSIAS ================= */
 /* Rosstat: areas and 2021 census [S32]; shares and densities are our calculations from those figures */
@@ -1237,13 +1308,13 @@ window.addEventListener('scroll',function(){topBtn.classList.toggle('show',windo
 topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
 
 /* ================= BOOT ================= */
-buildBib();landInit();featInit();acqInit();powerInit();peopleInit();metInit();cultureInit();lensInit();worldInit();futureInit();cite(document.querySelector('main'));onScroll();
+buildBib();landInit();featInit();acqInit();powerInit();peopleInit();metInit();cultureInit();lensInit();popInit();hrInit();worldInit();futureInit();cite(document.querySelector('main'));onScroll();
 function boot(){
   OK=!!(window.Plotly&&window.PlotlyGeoAssets&&window.PlotlyGeoAssets.topojson&&window.GEO);
-  var boxes=['b-hero','b-head','b-land','b-acq','b-kal','b-pop','b-msk','b-fe','b-world'];
+  var boxes=['b-hero','b-head','b-land','b-acq','b-kal','b-pop','b-msk','b-fe','b-world','b-hr'];
   if(!OK){boxes.forEach(mapFail);return}
   lazy('b-hero','hero',heroGlobe);lazy('b-head','head',headMap);lazy('b-land','land',renderLand);lazy('b-acq','acq',acqMap);
-  lazy('b-kal','kal',kalMap);lazy('b-pop','pop',popMap);lazy('b-msk','msk',mskMap);lazy('b-fe','fe',feMap);lazy('b-world','world',worldMap);
+  lazy('b-kal','kal',kalMap);lazy('b-pop','pop',popMap);lazy('b-msk','msk',mskMap);lazy('b-fe','fe',feMap);lazy('b-world','world',worldMap);lazy('b-hr','hr',hrMap);
 }
 if(document.readyState==='complete')boot();else window.addEventListener('load',boot);
 })();
